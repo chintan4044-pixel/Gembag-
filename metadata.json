@@ -1,0 +1,6 @@
+{
+  "name": "GEMBAG",
+  "description": "A luxury mobile app selling elegant ladies' purses and jewelry with a premium, minimalist dark aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
